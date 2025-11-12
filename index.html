@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon Clone with Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+  <!-- TOP NAVBAR (kept content, responsive) -->
+  <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="/images/ab.jpg" alt="Amazon" width="70" height="30">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNavbar"
+        aria-controls="topNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="topNavbar">
+        <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll align-items-center">
+          <li class="nav-item d-flex align-items-center">
+            <a class="nav-link active text-white" href="#">Deliver to</a>
+            <i class="fa-solid fa-location-dot text-white mx-2"></i>
+            <a class="nav-link active text-white" href="#">Pakistan</a>
+          </li>
+        </ul>
+
+        <!-- Search area - responsive using input-group and flexible sizing -->
+        <form class="d-flex align-items-center w-80 w-lg-50 mx-lg-3" role="search">
+          <div class="input-group">
+            <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              All
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Something else</a></li>
+            </ul>
+
+            <input class="form-control" type="search" placeholder="Search Amazon" aria-label="Search">
+            <button class="btn btn-warning" type="submit">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </form>
+
+        <!-- Right side account / orders / cart -->
+        <div class="d-flex align-items-center ms-3 gap-3">
+          <div class="text-white text-end d-none d-md-block">
+            <small>Hello, sign in</small><br>
+            <strong>Account & Lists</strong>
+          </div>
+          <div class="text-white text-end d-none d-md-block">
+            <small>Returns</small><br>
+            <strong>& Orders</strong>
+          </div>
+          <div>
+            <i class="fa-solid fa-cart-shopping fa-lg text-white"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECOND NAVBAR: fixed so it collapses properly on mobile -->
+  <nav class="navbar navbar-expand-md bg-secondary" data-bs-theme="dark">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#secondNavbar"
+        aria-controls="secondNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapsing content -->
+      <div class="collapse navbar-collapse" id="secondNavbar">
+        <!-- Left links: stacked on mobile, horizontal from md and up -->
+        <ul class="navbar-nav flex-column flex-md-row mb-2 mb-md-0">
+          <li class="nav-item"><a class="nav-link text-white" href="#">Today's Deals</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Customer Service</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Gift Cards</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Registry</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Sell</a></li>
+        </ul>
+
+        <!-- Center / growable area - will wrap on small screens -->
+        <div class="mx-auto d-none d-md-block">
+          <a class="nav-link text-white" href="#">Shop Deals In Electrics</a>
+        </div>
+
+        <!-- Right side: push to right on md+ -->
+        <div class="d-flex ms-md-auto">
+          <a class="nav-link text-white" href="#">Shop Deals In Electrics</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO IMAGE -->
+  <div>
+    <img src="/images/06.jpg" class="img-fluid" alt="">
+  </div>
+
+  <!-- THUMBNAILS -->
+  <div class="container text-center">
+    <div class="row">
+      <div class="col-6 col-sm-3 mt-5"><img src="/images/box1.jpg" class="img-thumbnail" alt="..."></div>
+      <div class="col-6 col-sm-3 mt-5"><img src="/images/box2.jpg" class="img-thumbnail" alt="..."></div>
+      <div class="col-6 col-sm-3 mt-5"><img src="/images/box3.jpg" class="img-thumbnail" alt="..."></div>
+      <div class="col-6 col-sm-3 mt-5"><img src="/images/box4.jpg" class="img-thumbnail" alt="..."></div>
+    </div>
+
+    <div class="row">
+      <div class="col-6 col-sm-3 mt-4"><img src="/images/box5.jpg" class="img-thumbnail" alt="..."></div>
+      <div class="col-6 col-sm-3 mt-4"><img src="/images/box6.jpg" class="img-thumbnail" alt="..."></div>
+      <div class="col-6 col-sm-3 mt-4"><img src="/images/box7.jpg" class="img-thumbnail" alt="..."></div>
+      <div class="col-6 col-sm-3 mt-4"><img src="/images/box8.jpg" class="img-thumbnail" alt="..."></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="bg-secondary text-white text-center p-5 foot-panel1 mt-5">Back To Top</div>
+
+    <div class="bg-secondary d-flex justify-content-around p-3 foot-panel2 flex-column flex-md-row gap-4">
+      <ul class="list-unstyled">
+        <p class="mb-1">Get To Know Us</p>
+        <li><a class="text-white">Careers</a></li>
+        <li><a class="text-white">Blog</a></li>
+        <li><a class="text-white">About Amazon</a></li>
+        <li><a class="text-white">Investor Relations</a></li>
+        <li><a class="text-white">Amazon Devices</a></li>
+        <li><a class="text-white">Amazon Science</a></li>
+      </ul>
+
+      <ul class="list-unstyled">
+        <p class="mb-1">Make Money with Us</p>
+        <li><a class="text-white">Sell on Amazon</a></li>
+        <li><a class="text-white">Sell on Amazon Business</a></li>
+        <li><a class="text-white">Sell on Amazon Global</a></li>
+      </ul>
+
+      <ul class="list-unstyled">
+        <p class="mb-1">Let Us Help You</p>
+        <li><a class="text-white">Your Account</a></li>
+        <li><a class="text-white">Shipping Rates</a></li>
+        <li><a class="text-white">Returns & Replacements</a></li>
+      </ul>
+    </div>
+
+    <div class="bg-dark text-white text-center p-3 foot-panel3">
+      <p class="mb-0">© 1996-2024, Amazon.com, Inc. or its affiliates</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
